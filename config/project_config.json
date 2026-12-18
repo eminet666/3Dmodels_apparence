@@ -1,0 +1,6 @@
+{
+  "fps": 30,
+  "blender_executable": "C:/Program Files/Blender Foundation/Blender/blender.exe",
+  "mixamo_dir": "assets/mixamo",
+  "default_track": "tracks/01_instanced_spheres"
+}
