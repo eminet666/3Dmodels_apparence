@@ -9,3 +9,12 @@
 - `tracks/04_vertex_colors_remesh/` : piste vertex colors + remesh
 - `config/` : paramètres JSON/YAML (chemins Blender, FPS, seeds, ratios)
 - `docs/` : notes et cadrage du projet
+
+## Initialisation git
+- git init -b main 
+- git status
+- git add . 
+- git commit -m "Initial project structure for 3D Mixamo tracks"
+- git remote add origin <URL_DU_DEPOT>git 
+- git branch -M main
+- push -u origin main

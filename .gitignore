@@ -2,6 +2,10 @@
 # Dossiers spécifiques au projet
 # ==========================================
 eminet_3Dmodels_apparence.code-workspace
+assets/mixamo/demo.fbx
+**/tracks
+_patch/
+_patch_backup/
 
 
 **/z_*/
